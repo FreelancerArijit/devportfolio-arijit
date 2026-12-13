@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Warm Editorial Ink Square Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#141413" />
+  <rect x="4.5" y="4.5" width="55" height="55" rx="11.5" stroke="#FAF8F4" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Editorial Architectural "A" Monogram -->
+  <path
+    d="M19 46L30.2 17.5C30.6 16.5 31.4 16 32.3 16C33.2 16 34 16.5 34.4 17.5L45.5 46"
+    stroke="#FAF8F4"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Terracotta Editorial Crossbar -->
+  <path
+    d="M23.5 36.5H39.5"
+    stroke="#C2410C"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <!-- Terracotta Period Accent -->
+  <circle cx="48.5" cy="44.5" r="3.5" fill="#C2410C" />
+</svg>
